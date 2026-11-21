@@ -6,7 +6,7 @@ event=$(jq -r '.hook_event_name // empty' 2>/dev/null <<<"$payload")
 case "$event" in
     PermissionRequest) ;;
     Stop)
-        [ "$(jq '(.background_tasks // []) | length' 2>/dev/null <<<"$payload")" = 0 ] || exit 0
+        [ "$(jq '[(.background_tasks // [])[] | select((.description // "") | startswith("live updates for artifact ") | not)] | length' 2>/dev/null <<<"$payload")" = 0 ] || exit 0
         ;;
     *) exit 0 ;;
 esac
