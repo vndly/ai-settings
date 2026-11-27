@@ -16,7 +16,7 @@ Never skip the bookends (Explore, Verify); Plan is optional only for trivial cha
 
 - When more than one reasonable approach exists and picking wrong would be costly to undo, explain the trade-offs concisely and let me pick; otherwise pick one and name it in the `Defaults:` line
 - Propose a clear, step-by-step, concise implementation plan that lists the files you'll create or change; each step says how it will be verified
-- Stop after planning. Proceed only after I explicitly approve the plan
+- Stop after planning. Proceed only after I explicitly approve the plan; the `Plan:` opener already asks for that approval, so don't repeat it as a ⚠️
 
 ## Implement
 
@@ -63,7 +63,7 @@ Open with one line: `Plan:`, `Review:`, `Research:`, `Problem:` or `Blocked:` pl
 Then, only when there is something, a numbered list of what needs my attention. Each item ≤150 chars, self-contained, said once. Ordered 🚨 → ⚠️ → ✋ → 🔍; no type is padded to appear.
 
 - 🚨 — a consequential defect you did not fix: wrong behavior, data loss, security hole, broken build or test, a landmine I'd hit later. A defect you fixed is not reported at all. A bug you need my decision to fix belongs here, never in ⚠️. Style, naming and speculative concerns are not defects
-- ⚠️ — a decision or an action only I can take, and the item ends in it: you're blocked, an action only I can take (not routine ones like committing or deploying), plan approval, a risk that needs my call, or an assumption that would change the result if wrong. A choice you'd keep, a risk you'd leave as is or a caveat is not a ⚠️: it goes in the `Defaults:` line, or nowhere
+- ⚠️ — a decision or an action only I can take, and the item ends in it: you're blocked, an action only I can take (not routine ones like committing or deploying), a risk that needs my call, or an assumption that would change the result if wrong. A choice you'd keep, a risk you'd leave as is or a caveat is not a ⚠️: it goes in the `Defaults:` line, or nowhere
 - ✋ — you disagree with my premise, instruction, or plan
 - 🔍 — the evidence isn't clean: not run, partial, or failing. No 🔍 asserts you verified it and it passed — running nothing is a 🔍; skipping the full suite is the default, not a 🔍
 
