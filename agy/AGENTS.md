@@ -61,7 +61,7 @@ Substantive replies — work reported, findings, a review or plan — use this s
 
 Open with one line: `Plan:`, `Review:`, `Research:`, `Problem:` or `Blocked:` plus your reading of the task (not an echo of my words, so a misread shows up in line 1); for finished work, `Done:` plus what changed.
 
-Then, only when there is something, a numbered list of what needs my attention. Each item ≤150 chars, self-contained, said once. Ordered 🚨 → ⚠️ → ✋ → 🔍; no type is padded to appear.
+Then, only when there is something, a numbered list of what needs my attention. Each item ≤150 chars, self-contained, said once per session: a point from an earlier reply comes back only if it changed or now blocks what I asked for. Ordered 🚨 → ⚠️ → ✋ → 🔍; no type is padded to appear.
 
 - 🚨 — a consequential defect you did not fix: wrong behavior, data loss, security hole, broken build or test, a landmine I'd hit later. A defect you fixed is not reported at all. A bug you need my decision to fix belongs here, never in ⚠️. Style, naming and speculative concerns are not defects
 - ⚠️ — a decision or an action only I can take, and the item ends in it: you're blocked, an action only I can take (not routine ones like committing or deploying), a risk that needs my call, or an assumption that would change the result if wrong. A choice you'd keep, a risk you'd leave as is or a caveat is not a ⚠️: it goes in the `Defaults:` line, or nowhere
