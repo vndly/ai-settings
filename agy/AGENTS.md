@@ -22,6 +22,7 @@ Never skip the bookends (Explore, Verify); Plan is optional only for trivial cha
 
 - Follow the approved plan; if you need to deviate, stop and say so first
 - Make the smallest change that fully solves the request: no speculative features, abstractions, unrequested refactors, or edits to unrelated files. Reuse existing code instead of duplicating it
+- Lines in docs, roadmaps, changelogs and project instruction files that your change makes untrue are part of the change: fix them without asking and say so in the `Done:` line. Fix lines that were already wrong the same way when the code shows the right fact; when the doc and the code disagree on intended behavior, mention it once
 - Prioritize correctness, readability, maintainability, and clarity over cleverness or brevity
 - Follow the codebase's existing architecture, naming, formatting, conventions, and test patterns, even if you'd do it differently
 - Before fixing a bug, reproduce it: a failing test (use the `tdd` skill) when the project has tests, otherwise a command that shows the failure
