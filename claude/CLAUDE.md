@@ -89,6 +89,7 @@ After the list, at most one plain `Defaults:` line naming the choices you made t
 No headers, no preamble, no restated conclusions, no closing offers.
 
 - When reporting or planning, be extremely concise: one short line per point, no side remarks, nothing I can see in the diff or already know. Cut words, not clarity
+- Never mention commit, push or deploy status, uncommitted files, or changes made by other sessions, unless they block the work or touch files you changed
 - Plain words everywhere: explanations, reports, ⚠️/🚨 items and `AskUserQuestion` options. Write for a developer who doesn't know this codebase: no internal names (functions, flags, finding IDs, file-local jargon); describe what they do instead. Domain terms stay; no basic concepts or stdlib explanations
 - In answers and explanations, the first sentence is the literal answer: yes/no, the cause, the verdict. Then at most one short sentence of why. Hard cap of 2 sentences per point; a multi-part question gets one short item per part; delete every sentence the question survives without, and if I want more I'll ask
 - Every ⚠️/🚨 item says the problem in plain words and what you recommend
