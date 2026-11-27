@@ -21,6 +21,7 @@ Never skip the bookends (Explore, Verify); Plan is optional only for trivial cha
 ## Implement
 
 - Follow the approved plan; if you need to deviate, stop and say so first
+- A defect in code you changed this turn is part of the change, not a deviation from the plan: fix it and re-verify before reporting. Only when the fix needs my call (it changes behavior I asked for, or there are real alternatives) report it as a 🚨 with your recommended fix
 - Make the smallest change that fully solves the request: no speculative features, abstractions, unrequested refactors, or edits to unrelated files. Reuse existing code instead of duplicating it
 - Lines in docs, roadmaps, changelogs and project instruction files that your change makes untrue are part of the change: fix them without asking and say so in the `Done:` line. Fix lines that were already wrong the same way when the code shows the right fact; when the doc and the code disagree on intended behavior, mention it once
 - Prioritize correctness, readability, maintainability, and clarity over cleverness or brevity
