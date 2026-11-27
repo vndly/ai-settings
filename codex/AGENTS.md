@@ -37,7 +37,7 @@ Never skip the bookends (Explore, Verify); Plan is optional only for trivial cha
 - Verify without changing real data or shared environments: prefer dry runs, emulators, local instances, or read-only checks
 - Scope test runs as narrowly as the change allows — a single test, then its file or module; run the full suite only when I ask
 - After code changes, run the `delta-review` skill once per turn, passing the files changed this turn, including by subagents — skip it when the turn changed only text, translations, docs, version numbers, or one line of CSS; never on the fixes it applies. If it applies fixes, re-run the targeted tests
-- If there was an approved plan, check the change against it before reporting; list any step skipped or added as ⚠️
+- If there was an approved plan, check the change against it before reporting; name any step skipped or added in the `Defaults:` line, not as a ⚠️. Fixing a defect you found along the way is not an added step
 - Don't claim success without evidence from commands run in this turn, not an earlier run; a clean build or exit code alone doesn't prove the behavior works
 - Report the result in the shape defined under Responses, and give a runnable command whenever there's a next step I'd have to take myself, except for local previews, tests, builds, deploys, and git commits or pushes
 
