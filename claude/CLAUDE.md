@@ -36,6 +36,7 @@ Never skip the bookends (Explore, Verify); Plan is optional only for trivial cha
 ## Verify
 
 - Run targeted tests, type checks, and linting if available; otherwise run a command or small script that exercises the change, and fall back to static review only when nothing can run
+- If the project is a web app and the change is visible in the browser, after tests pass also check it yourself with Claude in Chrome: new tab, local dev server on its own port, check the console, then close the tab and stop the server; say what was and wasn't checked. If Chrome isn't connected, or a sign-in page blocks you (use a documented local/demo login if there is one, never real credentials), leave the tab as is and end the turn with `Blocked:` asking me to connect or sign in and say "continue"
 - Verify without changing real data or shared environments: prefer dry runs, emulators, local instances, or read-only checks
 - Scope test runs as narrowly as the change allows — a single test, then its file or module; run the full suite only when I ask
 - After code changes, run the `delta-review` skill once per turn, passing the files changed this turn, including by subagents — skip it when the turn changed only text, translations, docs, version numbers, or one line of CSS; never on the fixes it applies. If it applies fixes, re-run the targeted tests
